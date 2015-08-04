@@ -1,2 +1,2 @@
-This is the EA Model for this project: 
+This is the EA Model for this project, only to show how the entities will link between them: 
 ![ERD](https://github.com/PMenezes/FoodReserve/blob/master/images/ERD%20%26%20Data%20Flow%20-%20FoodRes.png)
